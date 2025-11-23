@@ -1,0 +1,96 @@
+.secao-criadores {
+    padding: 0 20px 40px; /* Espaçamento inferior */
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+body {
+  background-color: #198754;
+  min-height: 100vh;
+  padding-top: 70px;
+  font-family: 'Segoe UI', sans-serif;	
+}
+.titulo-criadores {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: white;
+    margin: 40px 0 30px;
+    padding-top: 20px;
+    text-align: center; 
+}
+
+.bloco-criador {
+    display: flex; /* layout horizontal */
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 30px;
+    background-color: #ffffff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Sombra mais destacada */
+    transition: transform 0.5s ease-out, box-shadow 0.5s ease-out; 
+}
+
+.bloco-criador:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+}
+
+.bloco-criador.criador-reverse {
+    flex-direction: row-reverse;
+}
+
+.criador-imagem {
+    flex: 0 0 200px; 
+    height: 200px;
+    overflow: hidden;
+    border-radius: 50%; /* Imagem redonda */
+    box-shadow: 0 0 0 5px #f7f3e8, 0 0 0 8px #4b4b4b; 
+}
+
+.criador-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top; 
+}
+
+.criador-descricao {
+    flex: 1; 
+}
+
+.criador-descricao h4 {
+    color: #4b4b4b; 
+    font-size: 1.5em;
+    margin-bottom: 8px;
+}
+
+.criador-descricao p {
+    color: #198754;;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 768px) {
+    
+    .bloco-criador,
+    .bloco-criador.criador-reverse {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    .criador-imagem {
+        width: 150px; 
+        height: 150px;
+        margin-bottom: 10px;
+        box-shadow: 0 0 0 3px #f7f3e8, 0 0 0 6px #198754;
+    }
+    
+    .criador-descricao h4 {
+        margin-top: 10px;
+        font-size: 1.3em;
+    }
+}

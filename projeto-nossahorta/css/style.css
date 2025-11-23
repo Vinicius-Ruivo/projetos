@@ -1,0 +1,112 @@
+/* ==================== */
+/* RESET E BASE */
+/* ==================== */
+body{
+  background-image: url('/images/wallpaper.png');
+  min-height: 100vh;
+  padding-top: 70px;
+  font-family: 'Segoe UI', sans-serif;	
+}
+
+/* ==================== */
+/* NAVBAR */
+/* ==================== */
+.navbar {
+  padding: 1.2rem 0;
+  font-size: 1.1rem; /* aumenta o tamanho dos links */
+}
+.secao-criadores{
+    background-image: url('/images/wallpaper.png');
+}
+.container py-5{
+    background-image: url('/images/wallpaper.png');
+}
+.navbar-brand {
+  font-size: 1.6rem; /* aumenta o “NossaHorta” */
+}
+#h2{
+    color:white;
+    font-family: "TASA Explorer", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.navbar-nav .nav-link {
+  color: #198754 !important;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0a3622 !important;
+}
+
+.btn-success {
+  background-color: #198754;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+.btn-success:hover {
+  background-color: #157347;
+}
+
+/* ==================== */
+/* HERO SECTION */
+/* ==================== */
+.hero-section {
+  position: relative;
+  background-image: url('../images/alimentos/banner.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  color: white;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-section h1 {
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  font-size: 5rem;
+  font-weight: 800;
+  
+}
+
+.hero-section p {
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  font-size: 1.3rem;
+  line-height: 1.8;
+  
+}
+
+/* ==================== */
+/* CARDS */
+/* ==================== */
+.card-hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+  cursor: pointer; 
+}
+
+.card-hover-effect:hover {
+  transform: translateY(-5px) scale(1.02); 
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25) !important; 
+}
+
+.card-img-top {
+  height: 200px; 
+  object-fit: cover; 
+}
+
+/* ==================== */
+/* FOOTER */
+/* ==================== */
+footer {
+  color: white;
+  background-color: green;
+}
+.rodape {
+    background-image: url('/images/wallpaper.png');
+}

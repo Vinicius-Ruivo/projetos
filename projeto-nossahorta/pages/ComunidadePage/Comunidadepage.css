@@ -1,0 +1,270 @@
+:root {
+    --cor-primaria: #198754; /* Cor de sucesso do Bootstrap (verde) */
+    --cor-destaque: #28a745; 
+    --cor-fundo-claro: #f3f7f0; /* Cor de fundo do style.css */
+    --cor-texto-principal: #212529;
+    --cor-cinza-suave: #6c757d;
+    --cor-borda: #dee2e6;
+}
+
+body {
+    /* Garante que a fonte seja clara e que o fundo seja padronizado */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--cor-texto-principal);
+}
+
+
+.comunidade-main{
+    display: flex;
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 0 15px;
+    gap: 30px;
+}
+
+.sidebar {
+    flex: 0 0 300px; /* Largura fixa para a sidebar */
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-content {
+    flex: 1;
+}
+
+.sidebar h3 {
+    color: var(--cor-primaria);
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Estilo para a lista de categorias */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    transition: color 0.2s;
+}
+
+.sidebar ul li a:hover {
+    color: var(--cor-destaque);
+}
+
+.sidebar .badge {
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-cinza-suave);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.member-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 5px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.member-card img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    border: 2px solid var(--cor-primaria);
+}
+#h2{
+    font-family: "TASA Explorer", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    color:white;
+}
+.member-card a {
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+    font-weight: 500;
+}
+
+.member-card a:hover {
+    color: var(--cor-primaria);
+}
+
+.forum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--cor-primaria);
+}
+
+.forum-header h2 {
+    color: var(--cor-primaria);
+    font-size: 2rem;
+    font-weight: bold;
+    
+    font-family: "TASA Explorer", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.topico-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-bottom: 15px;
+    border-left: 5px solid var(--cor-primaria);
+    transition: box-shadow 0.3s, transform 0.2s;
+}
+
+.topico-item:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.tag-categoria {
+    display: inline-block;
+    background-color: #e6ffe6; 
+    color: var(--cor-destaque);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.topico-item h3 a {
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.topico-item h3 a:hover {
+    color: var(--cor-primaria);
+}
+
+.topico-trecho {
+    margin: 10px 0;
+    color: var(--cor-cinza-suave) !important;
+}
+
+.topico-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #eee;
+}
+
+.interacoes {
+    font-size: 0.9rem;
+    color: var(--cor-cinza-suave);
+}
+
+.interacoes i {
+    color: var(--cor-primaria);
+    margin-right: 3px;
+}
+
+.btn-reacao {
+    background: none;
+    border: none;
+    color: var(--cor-cinza-suave);
+    cursor: pointer;
+    margin-left: 10px;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.btn-reacao[data-tipo="gostei"]:hover {
+    color: #dc3545; /* Vermelho Bootstrap */
+}
+
+.btn-reacao[data-tipo="util"]:hover {
+    color: var(--cor-destaque); /* Verde */
+}
+
+.pagination a {
+    text-decoration: none;
+    padding: 8px 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 5px;
+    color: var(--cor-texto-principal) !important;
+    transition: background-color 0.2s;
+}
+
+.pagination a:hover {
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-primaria) !important;
+    border-color: var(--cor-primaria);
+}
+
+.pagination a[style*="font-weight: bold;"] { /* Estilo para o link ativo */
+    background-color: var(--cor-primaria);
+    color: white !important;
+    border-color: var(--cor-primaria);
+}
+
+@media (max-width: 992px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        flex: auto;
+        width: 100%;
+    }
+
+    .forum-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .forum-header h2 {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links {
+        margin: 10px 0;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+        font-size: 0.9rem;
+    }
+
+    .topico-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topico-info small {
+        margin-bottom: 10px;
+    }
+}
